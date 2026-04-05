@@ -76,6 +76,3 @@ A modern personal blog application built with **Go** and **React**. This project
 
 ## Roadmap.sh Project
 This project was built as part of the roadmap.sh project collection to practice backend and frontend integration, filesystem operations, and authentication.
-
----
-Built with ❤️ by [Ahad](https://github.com/Ahad-41)
